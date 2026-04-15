@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PactFlow | Sovereign Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed-dim": "#31e368",
+                    "surface": "#0f131f",
+                    "on-secondary-fixed-variant": "#3d4664",
+                    "on-surface": "#dfe2f3",
+                    "surface-container-highest": "#313442",
+                    "on-primary-container": "#008f3a",
+                    "outline": "#909096",
+                    "on-surface-variant": "#c7c6cc",
+                    "surface-dim": "#0f131f",
+                    "on-error-container": "#ffdad6",
+                    "on-error": "#690005",
+                    "error-container": "#93000a",
+                    "primary-fixed": "#69ff88",
+                    "background": "#0f131f",
+                    "inverse-primary": "#006e2b",
+                    "surface-container-high": "#262a37",
+                    "secondary": "#bdc5e9",
+                    "tertiary-fixed": "#69ff88",
+                    "on-tertiary": "#003912",
+                    "secondary-fixed": "#dbe1ff",
+                    "on-primary-fixed": "#002108",
+                    "primary-container": "#001203",
+                    "inverse-on-surface": "#2c303d",
+                    "primary": "#31e368",
+                    "on-primary-fixed-variant": "#00531e",
+                    "outline-variant": "#46464c",
+                    "surface-bright": "#353946",
+                    "on-tertiary-container": "#008f3a",
+                    "surface-container": "#1b1f2c",
+                    "surface-tint": "#31e368",
+                    "on-tertiary-fixed": "#002108",
+                    "surface-variant": "#313442",
+                    "error": "#ffb4ab",
+                    "secondary-fixed-dim": "#bdc5e9",
+                    "on-secondary-fixed": "#111a36",
+                    "surface-container-lowest": "#0a0e1a",
+                    "on-background": "#dfe2f3",
+                    "on-secondary": "#262f4c",
+                    "tertiary": "#31e368",
+                    "secondary-container": "#3d4664",
+                    "inverse-surface": "#dfe2f3",
+                    "on-secondary-container": "#abb4d7",
+                    "tertiary-container": "#001203",
+                    "on-primary": "#003912",
+                    "surface-container-low": "#171b28",
+                    "on-tertiary-fixed-variant": "#00531e",
+                    "primary-fixed-dim": "#31e368"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(23, 27, 40, 0.65);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(49, 227, 104, 0.4);
+        }
+        .contract-web-bg {
+            background: radial-gradient(circle at center, #1b1f2c 0%, #0a0e1a 100%);
+        }
+        .pulse-emerald {
+            box-shadow: 0 0 0 0 rgba(49, 227, 104, 0.4);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(49, 227, 104, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(49, 227, 104, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(49, 227, 104, 0); }
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-hidden h-screen select-none">
+<!-- 3D Environment Background -->
+<div class="fixed inset-0 z-0 contract-web-bg overflow-hidden">
+<div class="absolute inset-0 opacity-40">
+<!-- Simulated 3D Contract Web Nodes & Lines -->
+<svg class="w-full h-full" preserveaspectratio="xMidYMid slice" viewbox="0 0 1000 1000">
+<defs>
+<radialgradient cx="50%" cy="50%" id="nodeGradient" r="50%">
+<stop offset="0%" stop-color="#31e368"></stop>
+<stop offset="100%" stop-color="#003912" stop-opacity="0"></stop>
+</radialgradient>
+</defs>
+<!-- Large Rotating Connections -->
+<g class="animate-[spin_120s_linear_infinite] origin-center">
+<line opacity="0.3" stroke="#31e368" stroke-dasharray="4 8" stroke-width="0.5" x1="200" x2="800" y1="200" y2="800"></line>
+<line opacity="0.2" stroke="#31e368" stroke-dasharray="2 10" stroke-width="0.5" x1="800" x2="200" y1="200" y2="800"></line>
+<circle cx="500" cy="500" fill="none" opacity="0.1" r="300" stroke="#31e368" stroke-width="0.2"></circle>
+<!-- Nodes -->
+<circle cx="200" cy="200" fill="url(#nodeGradient)" r="4"></circle>
+<circle cx="800" cy="800" fill="url(#nodeGradient)" r="6"></circle>
+<circle cx="800" cy="200" fill="url(#nodeGradient)" r="3"></circle>
+<circle cx="200" cy="800" fill="url(#nodeGradient)" r="5"></circle>
+</g>
+<g class="animate-[spin_80s_linear_infinite_reverse] origin-center opacity-60">
+<line opacity="0.2" stroke="#31e368" stroke-width="0.3" x1="500" x2="500" y1="100" y2="900"></line>
+<circle cx="500" cy="100" fill="#31e368" r="2"></circle>
+<circle cx="500" cy="900" fill="#31e368" r="2"></circle>
+</g>
+</svg>
+</div>
+<!-- Depth Mask -->
+<div class="absolute inset-0 bg-linear-to-b from-surface-container-lowest/20 via-transparent to-surface-container-lowest"></div>
+</div>
+<!-- Foreground UI Content -->
+<main class="relative z-10 flex flex-col items-center justify-between h-full px-6 pt-12 pb-8">
+<!-- Top Status Bar -->
+<div class="w-full flex justify-center">
+<div class="inline-flex items-center gap-2 bg-surface-container-high/40 backdrop-blur-md px-4 py-2 rounded-full border border-outline-variant/10">
+<span class="w-2 h-2 bg-primary rounded-full pulse-emerald"></span>
+<span class="text-[10px] font-label uppercase tracking-[0.2em] text-on-surface-variant">Oracle Nodes: Active</span>
+</div>
+</div>
+<!-- Central Hero Section (Glassmorphism Card) -->
+<div class="w-full max-w-md glass-panel p-8 md:p-12 rounded-xl border border-outline-variant/20 shadow-2xl flex flex-col items-center text-center">
+<!-- Minimalist Logo -->
+<div class="mb-8 p-4 bg-primary/10 rounded-2xl border border-primary/20">
+<span class="material-symbols-outlined text-primary text-5xl" style="font-variation-settings: 'FILL' 1;">hub</span>
+</div>
+<!-- Heading -->
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl leading-tight tracking-tighter text-on-surface mb-3">
+                PactFlow
+            </h1>
+<p class="font-body text-secondary text-sm md:text-base tracking-wide mb-10 opacity-80">
+                Optimizing Legal Intelligence
+            </p>
+<!-- 3D Progress Bar Section -->
+<div class="w-full mb-10">
+<div class="flex justify-between items-end mb-3">
+<span class="text-[10px] font-label uppercase tracking-widest text-primary font-bold">Milestone Unlocked</span>
+<span class="text-xs font-label text-on-surface-variant">40% Sync</span>
+</div>
+<!-- 3D Styled Progress Bar -->
+<div class="h-3 w-full bg-surface-container-highest rounded-full overflow-hidden relative shadow-inner">
+<div class="absolute top-0 left-0 h-full w-[40%] bg-linear-to-r from-on-primary-fixed-variant to-primary rounded-full flex items-center justify-end pr-1">
+<!-- Light Streak Highlight -->
+<div class="absolute inset-0 bg-linear-to-b from-white/20 to-transparent"></div>
+<div class="w-1.5 h-1.5 bg-white rounded-full shadow-[0_0_8px_#ffffff] animate-pulse"></div>
+</div>
+</div>
+</div>
+<!-- Rotating Taglines -->
+<div class="h-6 overflow-hidden">
+<div class="flex flex-col gap-1 transition-transform duration-500">
+<span class="text-xs font-label text-on-surface-variant/60 tracking-widest uppercase">Automated Verification</span>
+</div>
+</div>
+</div>
+<!-- Bottom Sheet Inspired CTA -->
+<div class="w-full max-w-lg mb-4">
+<div class="bg-surface-container-low/40 backdrop-blur-xl rounded-t-xl p-2 pb-0">
+<button class="w-full group relative overflow-hidden bg-linear-to-br from-primary to-on-primary-container text-on-primary font-headline font-bold text-lg py-5 rounded-lg shadow-2xl transition-all active:scale-95">
+<!-- Glass Shine Effect -->
+<div class="absolute inset-0 opacity-0 group-hover:opacity-20 bg-linear-to-r from-transparent via-white to-transparent -translate-x-full group-hover:translate-x-full transition-all duration-700"></div>
+<div class="relative flex items-center justify-center gap-3">
+<span>Enter Dashboard</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+</div>
+<!-- Bottom Indicator for Mobile PWA Feel -->
+<div class="flex justify-center mt-6">
+<div class="w-16 h-1.5 bg-surface-container-highest rounded-full"></div>
+</div>
+</div>
+</main>
+<!-- Shared Components Integration (Hidden Logic) -->
+<div class="hidden">
+<!-- Mapping to JSON Shell Visibility Rules -->
+<!-- This screen is a 'Launch' splash, so we suppress navigation as per "Automatic Suppression" rule -->
+</div>
+<!-- Decorative Elements -->
+<div class="fixed top-0 left-0 w-full h-32 bg-linear-to-b from-surface-container-lowest to-transparent pointer-events-none opacity-40"></div>
+<div class="fixed bottom-0 left-0 w-full h-48 bg-linear-to-t from-surface-container-lowest to-transparent pointer-events-none opacity-80"></div>
+<!-- Visual Polish: Grain Overlay -->
+<div class="fixed inset-0 pointer-events-none opacity-[0.03] mix-blend-overlay">
+<svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<filter id="noiseFilter">
+<feturbulence basefrequency="0.65" numoctaves="3" stitchtiles="stitch" type="fractalNoise"></feturbulence>
+</filter>
+<rect filter="url(#noiseFilter)" height="100%" width="100%"></rect>
+</svg>
+</div>
+</body></html>
